@@ -1,0 +1,25 @@
+# Obsidian local workspace state — per-machine UI state (open tabs, recent files,
+# window layout, pane sizes). Churns on every session and means nothing to anyone
+# else. Vault *content* and shared settings (app.json, appearance.json,
+# core-plugins.json, graph.json) are intentionally tracked so the vault renders
+# the same way when someone else opens it.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# Secrets — nothing here should ever hold credentials, but this repo is published
+# publicly, so the guard stays.
+.env
+*.env
+.env.*
+*.key
+*.pem
+
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+~$*
