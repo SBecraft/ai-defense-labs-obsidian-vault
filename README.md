@@ -1,4 +1,4 @@
-# ai-defense-labs-obsidian-vault
+# AI Defense Labs — Obsidian Vault
 
 This repo is my working space for Module 6, 8 & 10- an Obsidian Vault in AI Cyber Defense Ops, a Just Hacking Training (JHT) course offered by Women in CyberSecurity (WiCyS) and taught by Anton Ovrutsky (justhacking.com). All modules found in the ai-defense-labs repo at https://github.com/SBecraft/ai-defense-labs
 
